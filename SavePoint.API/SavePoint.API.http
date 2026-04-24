@@ -1,0 +1,6 @@
+@SavePoint.API_HostAddress = http://localhost:5075
+
+GET {{SavePoint.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

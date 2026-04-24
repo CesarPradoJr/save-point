@@ -1,0 +1,18 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: savepoint-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: "savepointdb"
+      POSTGRES_USER: "postgres"
+      POSTGRES_PASSWORD: "123456"
+    ports:
+      - "5433:5432"
+    volumes:
+      - savepoint_data:/var/lib/postgresql/data
+
+volumes:
+  savepoint_data:

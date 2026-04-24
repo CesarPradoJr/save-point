@@ -1,0 +1,12 @@
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\bin\Debug\net8.0\SavePoint.Domain.deps.json
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\bin\Debug\net8.0\SavePoint.Domain.dll
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\bin\Debug\net8.0\SavePoint.Domain.pdb
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.AssemblyInfoInputs.cache
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.AssemblyInfo.cs
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.csproj.CoreCompileInputs.cache
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.sourcelink.json
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.dll
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\refint\SavePoint.Domain.dll
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\SavePoint.Domain.pdb
+C:\Users\cesar.junior\source\repos\save-point\SavePoint.Domain\obj\Debug\net8.0\ref\SavePoint.Domain.dll
